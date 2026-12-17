@@ -1,0 +1,1310 @@
+<?xml version="1.0"?>
+<!--Data Masker DMSMasking Set-->
+<DMSSetContainer_MaskingSet>
+  <DMSVersion Value="7.1.37.8410" />
+  <MaskingSetId>djSVsQhK8kWivF1fHxTTSPoS6kAEPQBNioa+oosn0Mw=</MaskingSetId>
+  <MaskingSetOptions>
+    <maskingSetNotesTitle Value="Comments and Notes" />
+    <maskingSetNotesComments Value="Comments and notes are displayed here.&#xD;&#xA;&#xD;&#xA;Use the Edit button on the Misc. Setup tab to change this information or to prevent it from being shown." />
+    <ShowNotesOnSetLoad Value="False" />
+    <NoShowSaveFeedback Value="False" />
+    <TestConnBeforeRunningSet Value="False" />
+    <EnableANDClausesOnT2TRules Value="False" />
+    <EnableAdvancedRuleTools Value="False" />
+    <SuppressNoRowsInStage2Warnings Value="False" />
+    <PermitCrossInstanceRules Value="False" />
+    <PermitCrossSchemaSyncMgrRules Value="False" />
+    <PermitCrossSchemaT2TRules Value="True" />
+    <Treat19000101AsEmptyDate Value="False" />
+    <LegacyPerformanceMode Value="False" />
+    <AutoCreateStatsTables Value="True" />
+    <AutoTruncateStatsTables Value="True" />
+    <EnableDeltaMarkers Value="True" />
+    <PutSetNameInWindowTitle Value="False" />
+    <CreateNewLogFileOnEachRun Value="False" />
+    <PermitIsNullsToBeForcedOff Value="False" />
+    <numWorkerThreads Value="2" />
+    <SpeedOrMemoryTradeoff Value="SPEEDORMEMORY_WANTSPEED" />
+    <DoNotUseTransactions Value="False" />
+    <AutoEmitRuleStatisticsReportToLog Value="True" />
+    <AutoEmitRuleStatisticsReportToFile Value="True" />
+    <AutoEmitRuleStatisticsReportDirectory Value="C:\Users\Alex.Yates\OneDrive - Redgate\Documents\Data Masker(SqlServer)\Reports" />
+    <AutoEmitTableStatsReportToLog Value="True" />
+    <AutoEmitTableStatsReportToFile Value="True" />
+    <AutoEmitTableStatsReportDirectory Value="C:\Users\Alex.Yates\OneDrive - Redgate\Documents\Data Masker(SqlServer)\Reports" />
+  </MaskingSetOptions>
+  <DMSSetContainer>
+    <DMSRuleBindingList>
+      <RuleController>
+        <DMSRule>
+          <RuleBlock Value="01" />
+          <RuleNumber Value="0001" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="00-0000-00" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <DMSSchemaEntity_Login>
+          <N2KSQLServerEntity_Login>
+            <N2KSQLServerEntity />
+            <ServerName Value="(local)\" />
+            <AuthenticationMode Value="Windows_Authentication" />
+            <UserName Value="" />
+            <RememberPassword Value="False" />
+            <WantCloudConnection Value="False" />
+            <ConnectionTimeout Value="5" />
+            <DatabaseName Value="DataMaskDemo_Staging" />
+            <SchemaName Value="dbo" />
+            <OnlyTablesWithRowsWereFetched Value="False" />
+            <SchemaTables>
+              <DMSSchemaEntity_Table>
+                <N2KSQLServerEntity_Table>
+                  <N2KSQLServerEntity />
+                  <TableName Value="COMPANY" />
+                  <RowCountInDB Value="50" />
+                  <IsTmp Value="False" />
+                  <IsGTmp Value="False" />
+                  <N2KSQLServerCollection_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="ClientNumber" />
+                        <IsNullable Value="False" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="int" />
+                        <OrdinalPosition Value="1" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="Masked_Company_Name" />
+                        <IsNullable Value="True" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="nvarchar" />
+                        <OrdinalPosition Value="2" />
+                        <CharacterMaximumLength Value="200" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                  </N2KSQLServerCollection_Column>
+                </N2KSQLServerEntity_Table>
+                <PlanType Value="WANTMASK_UNKNOWN" />
+                <PlanComments Value="" />
+              </DMSSchemaEntity_Table>
+              <DMSSchemaEntity_Table>
+                <N2KSQLServerEntity_Table>
+                  <N2KSQLServerEntity />
+                  <TableName Value="NAMES" />
+                  <RowCountInDB Value="50" />
+                  <IsTmp Value="False" />
+                  <IsGTmp Value="False" />
+                  <N2KSQLServerCollection_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="ClientNumber" />
+                        <IsNullable Value="False" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="int" />
+                        <OrdinalPosition Value="1" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="Masked_First_Name" />
+                        <IsNullable Value="True" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="nvarchar" />
+                        <OrdinalPosition Value="2" />
+                        <CharacterMaximumLength Value="100" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="Masked_Middle_Name" />
+                        <IsNullable Value="True" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="nvarchar" />
+                        <OrdinalPosition Value="3" />
+                        <CharacterMaximumLength Value="100" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="Masked_Last_Name" />
+                        <IsNullable Value="True" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="nvarchar" />
+                        <OrdinalPosition Value="4" />
+                        <CharacterMaximumLength Value="100" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="Masked_Title" />
+                        <IsNullable Value="True" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="nvarchar" />
+                        <OrdinalPosition Value="5" />
+                        <CharacterMaximumLength Value="100" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="Masked_First_Initial" />
+                        <IsNullable Value="True" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="nvarchar" />
+                        <OrdinalPosition Value="6" />
+                        <CharacterMaximumLength Value="10" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="Masked_Middle_Initial" />
+                        <IsNullable Value="True" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="nvarchar" />
+                        <OrdinalPosition Value="7" />
+                        <CharacterMaximumLength Value="10" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="Masked_Initials_And_Surname" />
+                        <IsNullable Value="True" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="nvarchar" />
+                        <OrdinalPosition Value="8" />
+                        <CharacterMaximumLength Value="300" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="Masked_Surname_Initials" />
+                        <IsNullable Value="True" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="nvarchar" />
+                        <OrdinalPosition Value="9" />
+                        <CharacterMaximumLength Value="300" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="Masked_Surname_FirstName" />
+                        <IsNullable Value="True" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="nvarchar" />
+                        <OrdinalPosition Value="10" />
+                        <CharacterMaximumLength Value="300" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="Masked_FirstName_MiddleInitial_Surname" />
+                        <IsNullable Value="True" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="nvarchar" />
+                        <OrdinalPosition Value="11" />
+                        <CharacterMaximumLength Value="300" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="Masked_FirstName_LastName" />
+                        <IsNullable Value="True" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="nvarchar" />
+                        <OrdinalPosition Value="12" />
+                        <CharacterMaximumLength Value="300" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                  </N2KSQLServerCollection_Column>
+                </N2KSQLServerEntity_Table>
+                <PlanType Value="WANTMASK_UNKNOWN" />
+                <PlanComments Value="" />
+              </DMSSchemaEntity_Table>
+            </SchemaTables>
+            <ExcludedTables />
+            <SchemaIndexes>
+              <DMSSchemaEntity_Index>
+                <N2KSQLServerEntity_Index>
+                  <N2KSQLServerEntity />
+                  <IndexName Value="PK_COMPANY" />
+                  <IndexTableName Value="COMPANY" />
+                  <IsUnique Value="True" />
+                  <IsPrimaryKey Value="True" />
+                  <N2KSQLServerCollection_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="ClientNumber" />
+                        <IsNullable Value="True" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="int" />
+                        <OrdinalPosition Value="1" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                  </N2KSQLServerCollection_Column>
+                </N2KSQLServerEntity_Index>
+              </DMSSchemaEntity_Index>
+              <DMSSchemaEntity_Index>
+                <N2KSQLServerEntity_Index>
+                  <N2KSQLServerEntity />
+                  <IndexName Value="PK_NAMES" />
+                  <IndexTableName Value="NAMES" />
+                  <IsUnique Value="True" />
+                  <IsPrimaryKey Value="True" />
+                  <N2KSQLServerCollection_Column>
+                    <DMSSchemaEntity_Column>
+                      <N2KSQLServerEntity_Column>
+                        <N2KSQLServerEntity />
+                        <ColumnName Value="ClientNumber" />
+                        <IsNullable Value="True" />
+                        <IsIdentity Value="False" />
+                        <ColumnDefault Value="" />
+                        <DataType Value="int" />
+                        <OrdinalPosition Value="1" />
+                      </N2KSQLServerEntity_Column>
+                      <PlanType Value="WANTMASK_UNKNOWN" />
+                      <PlanComments Value="" />
+                    </DMSSchemaEntity_Column>
+                  </N2KSQLServerCollection_Column>
+                </N2KSQLServerEntity_Index>
+              </DMSSchemaEntity_Index>
+            </SchemaIndexes>
+            <ExcludedIndexes />
+            <SchemaForeignKeys />
+            <SchemaTriggers />
+            <SchemaIndexWithTableLists />
+          </N2KSQLServerEntity_Login>
+        </DMSSchemaEntity_Login>
+        <IDColName Value="Data MaskerTmpIDCol" />
+        <PKNamePrefix Value="PK_DataMaskerTmp_" />
+        <StatsTabPrefix Value="DMSSTAT_" />
+        <StatsInTableDB Value="True" />
+        <StatsDatabaseName Value="" />
+        <StatsSchemaName Value="" />
+      </RuleController>
+      <TriggerMgrRule>
+        <DMSRule>
+          <RuleBlock Value="00" />
+          <RuleNumber Value="0002" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="01-0001" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <TriggerManagerActionType Value="DISABLE_TRIGGERS" />
+        <DMSRuleBindingList />
+      </TriggerMgrRule>
+      <TriggerMgrRule>
+        <DMSRule>
+          <RuleBlock Value="99" />
+          <RuleNumber Value="0003" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="01-0001" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <TriggerManagerActionType Value="ENABLE_TRIGGERS" />
+        <DMSRuleBindingList />
+      </TriggerMgrRule>
+      <RuleSubstitution>
+        <DMSRule>
+          <RuleBlock Value="00" />
+          <RuleNumber Value="0004" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="01-0001" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <TargetTableName Value="COMPANY" />
+        <UseDefaultCommitFrequency Value="True" />
+        <WhereClauseAndSamplingContainer>
+          <WhereClause Value="where ..." />
+          <WhereClauseMode Value="No_WhereClause" />
+          <WantSamplePercent Value="False" />
+          <SamplePercentage Value="100.00" />
+          <WantRowLimit Value="False" />
+          <RowLimit Value="1000" />
+          <WantDistinctSet Value="False" />
+          <ForceInLineNullSkips Value="False" />
+        </WhereClauseAndSamplingContainer>
+        <RangeOptionsContainer>
+          <RangeClause Value="" />
+          <RangeLow Value="" />
+          <RangeHigh Value="" />
+        </RangeOptionsContainer>
+        <DMSPickedColumnAndDataSetCollection>
+          <DMSPickedColumnAndDataSet>
+            <N2KSQLServerEntity_PickedColumn>
+              <N2KSQLServerEntity />
+              <ColumnName Value="Masked_Company_Name" />
+              <ColumnFullDataType Value="nvarchar(200)" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="2" />
+              <DataType Value="nvarchar" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <DataSet_CONAME>
+              <UpperCaseText Value="False" />
+              <UniqueValuesOnly Value="False" />
+              <UserSpecifiedSuffixes Value="True" />
+              <UserDefinedSuffixes Value="Ltd., Co., Inc." />
+            </DataSet_CONAME>
+          </DMSPickedColumnAndDataSet>
+        </DMSPickedColumnAndDataSetCollection>
+      </RuleSubstitution>
+      <RuleSubstitution>
+        <DMSRule>
+          <RuleBlock Value="00" />
+          <RuleNumber Value="0005" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="01-0001" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <TargetTableName Value="NAMES" />
+        <UseDefaultCommitFrequency Value="True" />
+        <WhereClauseAndSamplingContainer>
+          <WhereClause Value="where ..." />
+          <WhereClauseMode Value="No_WhereClause" />
+          <WantSamplePercent Value="False" />
+          <SamplePercentage Value="100.00" />
+          <WantRowLimit Value="False" />
+          <RowLimit Value="1000" />
+          <WantDistinctSet Value="False" />
+          <ForceInLineNullSkips Value="False" />
+        </WhereClauseAndSamplingContainer>
+        <RangeOptionsContainer>
+          <RangeClause Value="" />
+          <RangeLow Value="" />
+          <RangeHigh Value="" />
+        </RangeOptionsContainer>
+        <DMSPickedColumnAndDataSetCollection>
+          <DMSPickedColumnAndDataSet>
+            <N2KSQLServerEntity_PickedColumn>
+              <N2KSQLServerEntity />
+              <ColumnName Value="Masked_First_Name" />
+              <ColumnFullDataType Value="nvarchar(100)" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="2" />
+              <DataType Value="nvarchar" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <DataSet_MFNAME>
+              <UpperCaseText Value="False" />
+              <UniqueValuesOnly Value="False" />
+            </DataSet_MFNAME>
+          </DMSPickedColumnAndDataSet>
+          <DMSPickedColumnAndDataSet>
+            <N2KSQLServerEntity_PickedColumn>
+              <N2KSQLServerEntity />
+              <ColumnName Value="Masked_Middle_Name" />
+              <ColumnFullDataType Value="nvarchar(100)" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="3" />
+              <DataType Value="nvarchar" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <DataSet_MFNAME>
+              <UpperCaseText Value="False" />
+              <UniqueValuesOnly Value="False" />
+            </DataSet_MFNAME>
+          </DMSPickedColumnAndDataSet>
+          <DMSPickedColumnAndDataSet>
+            <N2KSQLServerEntity_PickedColumn>
+              <N2KSQLServerEntity />
+              <ColumnName Value="Masked_Last_Name" />
+              <ColumnFullDataType Value="nvarchar(100)" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="4" />
+              <DataType Value="nvarchar" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <DataSet_LNAMEL>
+              <UpperCaseText Value="False" />
+              <UniqueValuesOnly Value="False" />
+            </DataSet_LNAMEL>
+          </DMSPickedColumnAndDataSet>
+          <DMSPickedColumnAndDataSet>
+            <N2KSQLServerEntity_PickedColumn>
+              <N2KSQLServerEntity />
+              <ColumnName Value="Masked_Title" />
+              <ColumnFullDataType Value="nvarchar(100)" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="5" />
+              <DataType Value="nvarchar" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <DataSet_SURTIT>
+              <UpperCaseText Value="False" />
+              <AllGender Value="True" />
+              <MaleGender Value="False" />
+              <FemaleGender Value="False" />
+            </DataSet_SURTIT>
+          </DMSPickedColumnAndDataSet>
+        </DMSPickedColumnAndDataSetCollection>
+      </RuleSubstitution>
+      <RuleRowInternal>
+        <DMSRule>
+          <RuleBlock Value="00" />
+          <RuleNumber Value="0006" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="00-0005" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <TargetTableName Value="NAMES" />
+        <TargetColumnName Value="Masked_First_Initial" />
+        <ReplacementClause Value="SUBSTRING(Masked_First_Name,1,1)" />
+        <UseFastSinglePass Value="False" />
+        <UseDefaultCommitFrequency Value="True" />
+        <WhereClauseAndSamplingContainer>
+          <WhereClause Value="where ..." />
+          <WhereClauseMode Value="No_WhereClause" />
+          <WantSamplePercent Value="False" />
+          <SamplePercentage Value="100.00" />
+          <WantRowLimit Value="False" />
+          <RowLimit Value="1000" />
+          <WantDistinctSet Value="False" />
+          <ForceInLineNullSkips Value="False" />
+        </WhereClauseAndSamplingContainer>
+        <RangeOptionsContainer>
+          <RangeClause Value="" />
+          <RangeLow Value="" />
+          <RangeHigh Value="" />
+        </RangeOptionsContainer>
+        <DMSPickedParamAndDataSetCollection>
+          <DMSPickedParamAndDataSet>
+            <N2KSQLServerEntity_PickedParam>
+              <N2KSQLServerEntity />
+              <ParamNumber Value="1" />
+              <ParamName Value="DMSPARAM1" />
+            </N2KSQLServerEntity_PickedParam>
+            <DataSetBase />
+          </DMSPickedParamAndDataSet>
+        </DMSPickedParamAndDataSetCollection>
+      </RuleRowInternal>
+      <RuleRowInternal>
+        <DMSRule>
+          <RuleBlock Value="00" />
+          <RuleNumber Value="0007" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="00-0006" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <TargetTableName Value="NAMES" />
+        <TargetColumnName Value="Masked_Middle_Initial" />
+        <ReplacementClause Value="SUBSTRING(Masked_Middle_Name,1,1)" />
+        <UseFastSinglePass Value="False" />
+        <UseDefaultCommitFrequency Value="True" />
+        <WhereClauseAndSamplingContainer>
+          <WhereClause Value="where ..." />
+          <WhereClauseMode Value="No_WhereClause" />
+          <WantSamplePercent Value="False" />
+          <SamplePercentage Value="100.00" />
+          <WantRowLimit Value="False" />
+          <RowLimit Value="1000" />
+          <WantDistinctSet Value="False" />
+          <ForceInLineNullSkips Value="False" />
+        </WhereClauseAndSamplingContainer>
+        <RangeOptionsContainer>
+          <RangeClause Value="" />
+          <RangeLow Value="" />
+          <RangeHigh Value="" />
+        </RangeOptionsContainer>
+        <DMSPickedParamAndDataSetCollection>
+          <DMSPickedParamAndDataSet>
+            <N2KSQLServerEntity_PickedParam>
+              <N2KSQLServerEntity />
+              <ParamNumber Value="1" />
+              <ParamName Value="DMSPARAM1" />
+            </N2KSQLServerEntity_PickedParam>
+            <DataSetBase />
+          </DMSPickedParamAndDataSet>
+        </DMSPickedParamAndDataSetCollection>
+      </RuleRowInternal>
+      <RuleRowInternal>
+        <DMSRule>
+          <RuleBlock Value="00" />
+          <RuleNumber Value="0008" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="00-0007" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <TargetTableName Value="NAMES" />
+        <TargetColumnName Value="Masked_Initials_And_Surname" />
+        <ReplacementClause Value="Masked_First_Initial + '. ' + Masked_Middle_Initial + '. ' + Masked_Last_Name " />
+        <UseFastSinglePass Value="False" />
+        <UseDefaultCommitFrequency Value="True" />
+        <WhereClauseAndSamplingContainer>
+          <WhereClause Value="where ..." />
+          <WhereClauseMode Value="No_WhereClause" />
+          <WantSamplePercent Value="False" />
+          <SamplePercentage Value="100.00" />
+          <WantRowLimit Value="False" />
+          <RowLimit Value="1000" />
+          <WantDistinctSet Value="False" />
+          <ForceInLineNullSkips Value="False" />
+        </WhereClauseAndSamplingContainer>
+        <RangeOptionsContainer>
+          <RangeClause Value="" />
+          <RangeLow Value="" />
+          <RangeHigh Value="" />
+        </RangeOptionsContainer>
+        <DMSPickedParamAndDataSetCollection>
+          <DMSPickedParamAndDataSet>
+            <N2KSQLServerEntity_PickedParam>
+              <N2KSQLServerEntity />
+              <ParamNumber Value="1" />
+              <ParamName Value="DMSPARAM1" />
+            </N2KSQLServerEntity_PickedParam>
+            <DataSetBase />
+          </DMSPickedParamAndDataSet>
+        </DMSPickedParamAndDataSetCollection>
+      </RuleRowInternal>
+      <RuleRowInternal>
+        <DMSRule>
+          <RuleBlock Value="00" />
+          <RuleNumber Value="0009" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="00-0008" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <TargetTableName Value="NAMES" />
+        <TargetColumnName Value="Masked_Surname_Initials" />
+        <ReplacementClause Value=" Masked_Last_Name + ' '  + Masked_First_Initial + '. ' + Masked_Middle_Initial + '.'" />
+        <UseFastSinglePass Value="False" />
+        <UseDefaultCommitFrequency Value="True" />
+        <WhereClauseAndSamplingContainer>
+          <WhereClause Value="where ..." />
+          <WhereClauseMode Value="No_WhereClause" />
+          <WantSamplePercent Value="False" />
+          <SamplePercentage Value="100.00" />
+          <WantRowLimit Value="False" />
+          <RowLimit Value="1000" />
+          <WantDistinctSet Value="False" />
+          <ForceInLineNullSkips Value="False" />
+        </WhereClauseAndSamplingContainer>
+        <RangeOptionsContainer>
+          <RangeClause Value="" />
+          <RangeLow Value="" />
+          <RangeHigh Value="" />
+        </RangeOptionsContainer>
+        <DMSPickedParamAndDataSetCollection>
+          <DMSPickedParamAndDataSet>
+            <N2KSQLServerEntity_PickedParam>
+              <N2KSQLServerEntity />
+              <ParamNumber Value="1" />
+              <ParamName Value="DMSPARAM1" />
+            </N2KSQLServerEntity_PickedParam>
+            <DataSetBase />
+          </DMSPickedParamAndDataSet>
+        </DMSPickedParamAndDataSetCollection>
+      </RuleRowInternal>
+      <RuleRowInternal>
+        <DMSRule>
+          <RuleBlock Value="00" />
+          <RuleNumber Value="0010" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="00-0009" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <TargetTableName Value="NAMES" />
+        <TargetColumnName Value="Masked_Surname_FirstName" />
+        <ReplacementClause Value=" Masked_Last_Name + ' '  + Masked_First_Name" />
+        <UseFastSinglePass Value="False" />
+        <UseDefaultCommitFrequency Value="True" />
+        <WhereClauseAndSamplingContainer>
+          <WhereClause Value="where ..." />
+          <WhereClauseMode Value="No_WhereClause" />
+          <WantSamplePercent Value="False" />
+          <SamplePercentage Value="100.00" />
+          <WantRowLimit Value="False" />
+          <RowLimit Value="1000" />
+          <WantDistinctSet Value="False" />
+          <ForceInLineNullSkips Value="False" />
+        </WhereClauseAndSamplingContainer>
+        <RangeOptionsContainer>
+          <RangeClause Value="" />
+          <RangeLow Value="" />
+          <RangeHigh Value="" />
+        </RangeOptionsContainer>
+        <DMSPickedParamAndDataSetCollection>
+          <DMSPickedParamAndDataSet>
+            <N2KSQLServerEntity_PickedParam>
+              <N2KSQLServerEntity />
+              <ParamNumber Value="1" />
+              <ParamName Value="DMSPARAM1" />
+            </N2KSQLServerEntity_PickedParam>
+            <DataSetBase />
+          </DMSPickedParamAndDataSet>
+        </DMSPickedParamAndDataSetCollection>
+      </RuleRowInternal>
+      <RuleRowInternal>
+        <DMSRule>
+          <RuleBlock Value="00" />
+          <RuleNumber Value="0011" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="00-0010" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <TargetTableName Value="NAMES" />
+        <TargetColumnName Value="Masked_FirstName_MiddleInitial_Surname" />
+        <ReplacementClause Value=" Masked_Last_Name + ' ' + Masked_Middle_Initial + '. ' + Masked_First_Name" />
+        <UseFastSinglePass Value="False" />
+        <UseDefaultCommitFrequency Value="True" />
+        <WhereClauseAndSamplingContainer>
+          <WhereClause Value="where ..." />
+          <WhereClauseMode Value="No_WhereClause" />
+          <WantSamplePercent Value="False" />
+          <SamplePercentage Value="100.00" />
+          <WantRowLimit Value="False" />
+          <RowLimit Value="1000" />
+          <WantDistinctSet Value="False" />
+          <ForceInLineNullSkips Value="False" />
+        </WhereClauseAndSamplingContainer>
+        <RangeOptionsContainer>
+          <RangeClause Value="" />
+          <RangeLow Value="" />
+          <RangeHigh Value="" />
+        </RangeOptionsContainer>
+        <DMSPickedParamAndDataSetCollection>
+          <DMSPickedParamAndDataSet>
+            <N2KSQLServerEntity_PickedParam>
+              <N2KSQLServerEntity />
+              <ParamNumber Value="1" />
+              <ParamName Value="DMSPARAM1" />
+            </N2KSQLServerEntity_PickedParam>
+            <DataSetBase />
+          </DMSPickedParamAndDataSet>
+        </DMSPickedParamAndDataSetCollection>
+      </RuleRowInternal>
+      <RuleCrossDBT2T>
+        <DMSRule>
+          <RuleBlock Value="05" />
+          <RuleNumber Value="0012" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="01-0001" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <SourceTableName Value="COMPANY" />
+        <TargetTableName Value="dbo.Suppliers" />
+        <SyncColumnCollection>
+          <N2KSQLServerEntity_PickedColumnAndTextPair>
+            <N2KSQLServerEntity />
+            <OrdinalPosition Value="-1" />
+            <N2KSQLServerEntity_PickedColumn OBJNAME="PickedCol">
+              <N2KSQLServerEntity />
+              <ColumnName Value="Masked_Company_Name" />
+              <ColumnFullDataType Value="nvarchar(200)" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="-1" />
+              <DataType Value="unknown" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <PickedText Value="CompanyName" />
+          </N2KSQLServerEntity_PickedColumnAndTextPair>
+        </SyncColumnCollection>
+        <JoinColumnCollection>
+          <N2KSQLServerEntity_PickedColumnAndTextPair>
+            <N2KSQLServerEntity />
+            <OrdinalPosition Value="-1" />
+            <N2KSQLServerEntity_PickedColumn OBJNAME="PickedCol">
+              <N2KSQLServerEntity />
+              <ColumnName Value="ClientNumber" />
+              <ColumnFullDataType Value="int" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="-1" />
+              <DataType Value="unknown" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <PickedText Value="" />
+          </N2KSQLServerEntity_PickedColumnAndTextPair>
+        </JoinColumnCollection>
+        <WhereClauseAndSamplingContainer>
+          <WhereClause Value="" />
+          <WhereClauseMode Value="No_WhereClause" />
+          <WantSamplePercent Value="False" />
+          <SamplePercentage Value="100.00" />
+          <WantRowLimit Value="False" />
+          <RowLimit Value="1000" />
+          <WantDistinctSet Value="False" />
+          <ForceInLineNullSkips Value="False" />
+        </WhereClauseAndSamplingContainer>
+        <CrossDBLoginInfoContainer>
+          <TargetLoginName Value="" />
+          <TargetDatabaseName Value="DataMaskDemo_SourceB" />
+          <TargetServerName Value="localhost" />
+          <EnTargetPassword Value="ThK++OXUUIo=" />
+          <TargetConnectString Value="Data Source=%TARGETSERVERNAME%; Initial Catalog=%TARGETDATABASE%; Integrated Security=SSPI;" />
+          <TargetDatabaseType Value="SQL Server v2016 or higher" />
+          <OracleTCPIPPort Value="" />
+          <OracleServiceName Value="" />
+          <OracleUseTCPIP Value="True" />
+          <OracleUseTnsnames Value="False" />
+          <SQLServerUseSQLServerAuthentication Value="False" />
+          <SQLServerUseWindowsAuthentication Value="True" />
+        </CrossDBLoginInfoContainer>
+      </RuleCrossDBT2T>
+      <RuleCrossDBT2T>
+        <DMSRule>
+          <RuleBlock Value="06" />
+          <RuleNumber Value="0013" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="01-0001" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <SourceTableName Value="NAMES" />
+        <TargetTableName Value="dbo.People" />
+        <SyncColumnCollection>
+          <N2KSQLServerEntity_PickedColumnAndTextPair>
+            <N2KSQLServerEntity />
+            <OrdinalPosition Value="-1" />
+            <N2KSQLServerEntity_PickedColumn OBJNAME="PickedCol">
+              <N2KSQLServerEntity />
+              <ColumnName Value="Masked_Initials_And_Surname" />
+              <ColumnFullDataType Value="nvarchar(300)" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="-1" />
+              <DataType Value="unknown" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <PickedText Value="Name" />
+          </N2KSQLServerEntity_PickedColumnAndTextPair>
+        </SyncColumnCollection>
+        <JoinColumnCollection>
+          <N2KSQLServerEntity_PickedColumnAndTextPair>
+            <N2KSQLServerEntity />
+            <OrdinalPosition Value="-1" />
+            <N2KSQLServerEntity_PickedColumn OBJNAME="PickedCol">
+              <N2KSQLServerEntity />
+              <ColumnName Value="ClientNumber" />
+              <ColumnFullDataType Value="int" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="-1" />
+              <DataType Value="unknown" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <PickedText Value="" />
+          </N2KSQLServerEntity_PickedColumnAndTextPair>
+        </JoinColumnCollection>
+        <WhereClauseAndSamplingContainer>
+          <WhereClause Value="" />
+          <WhereClauseMode Value="No_WhereClause" />
+          <WantSamplePercent Value="False" />
+          <SamplePercentage Value="100.00" />
+          <WantRowLimit Value="False" />
+          <RowLimit Value="1000" />
+          <WantDistinctSet Value="False" />
+          <ForceInLineNullSkips Value="False" />
+        </WhereClauseAndSamplingContainer>
+        <CrossDBLoginInfoContainer>
+          <TargetLoginName Value="" />
+          <TargetDatabaseName Value="DataMaskDemo_SourceB" />
+          <TargetServerName Value="localhost" />
+          <EnTargetPassword Value="ThK++OXUUIo=" />
+          <TargetConnectString Value="Data Source=%TARGETSERVERNAME%; Initial Catalog=%TARGETDATABASE%; Integrated Security=SSPI;" />
+          <TargetDatabaseType Value="SQL Server v2016 or higher" />
+          <OracleTCPIPPort Value="" />
+          <OracleServiceName Value="" />
+          <OracleUseTCPIP Value="True" />
+          <OracleUseTnsnames Value="False" />
+          <SQLServerUseSQLServerAuthentication Value="False" />
+          <SQLServerUseWindowsAuthentication Value="True" />
+        </CrossDBLoginInfoContainer>
+      </RuleCrossDBT2T>
+      <RuleCrossDBT2T>
+        <DMSRule>
+          <RuleBlock Value="07" />
+          <RuleNumber Value="0014" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="01-0001" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <SourceTableName Value="NAMES" />
+        <TargetTableName Value="dbo.Users" />
+        <SyncColumnCollection>
+          <N2KSQLServerEntity_PickedColumnAndTextPair>
+            <N2KSQLServerEntity />
+            <OrdinalPosition Value="-1" />
+            <N2KSQLServerEntity_PickedColumn OBJNAME="PickedCol">
+              <N2KSQLServerEntity />
+              <ColumnName Value="Masked_First_Name" />
+              <ColumnFullDataType Value="nvarchar(100)" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="-1" />
+              <DataType Value="unknown" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <PickedText Value="FirstName" />
+          </N2KSQLServerEntity_PickedColumnAndTextPair>
+          <N2KSQLServerEntity_PickedColumnAndTextPair>
+            <N2KSQLServerEntity />
+            <OrdinalPosition Value="-1" />
+            <N2KSQLServerEntity_PickedColumn OBJNAME="PickedCol">
+              <N2KSQLServerEntity />
+              <ColumnName Value="Masked_Last_Name" />
+              <ColumnFullDataType Value="nvarchar(100)" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="-1" />
+              <DataType Value="unknown" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <PickedText Value="LastName" />
+          </N2KSQLServerEntity_PickedColumnAndTextPair>
+        </SyncColumnCollection>
+        <JoinColumnCollection>
+          <N2KSQLServerEntity_PickedColumnAndTextPair>
+            <N2KSQLServerEntity />
+            <OrdinalPosition Value="-1" />
+            <N2KSQLServerEntity_PickedColumn OBJNAME="PickedCol">
+              <N2KSQLServerEntity />
+              <ColumnName Value="ClientNumber" />
+              <ColumnFullDataType Value="int" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="-1" />
+              <DataType Value="unknown" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <PickedText Value="" />
+          </N2KSQLServerEntity_PickedColumnAndTextPair>
+        </JoinColumnCollection>
+        <WhereClauseAndSamplingContainer>
+          <WhereClause Value="" />
+          <WhereClauseMode Value="No_WhereClause" />
+          <WantSamplePercent Value="False" />
+          <SamplePercentage Value="100.00" />
+          <WantRowLimit Value="False" />
+          <RowLimit Value="1000" />
+          <WantDistinctSet Value="False" />
+          <ForceInLineNullSkips Value="False" />
+        </WhereClauseAndSamplingContainer>
+        <CrossDBLoginInfoContainer>
+          <TargetLoginName Value="" />
+          <TargetDatabaseName Value="DataMaskDemo_SourceA" />
+          <TargetServerName Value="localhost" />
+          <EnTargetPassword Value="ThK++OXUUIo=" />
+          <TargetConnectString Value="Data Source=%TARGETSERVERNAME%; Initial Catalog=%TARGETDATABASE%; Integrated Security=SSPI;" />
+          <TargetDatabaseType Value="SQL Server v2016 or higher" />
+          <OracleTCPIPPort Value="" />
+          <OracleServiceName Value="" />
+          <OracleUseTCPIP Value="True" />
+          <OracleUseTnsnames Value="False" />
+          <SQLServerUseSQLServerAuthentication Value="False" />
+          <SQLServerUseWindowsAuthentication Value="True" />
+        </CrossDBLoginInfoContainer>
+      </RuleCrossDBT2T>
+      <RuleRowInternal>
+        <DMSRule>
+          <RuleBlock Value="00" />
+          <RuleNumber Value="0015" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="00-0011" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <TargetTableName Value="NAMES" />
+        <TargetColumnName Value="Masked_FirstName_LastName" />
+        <ReplacementClause Value="Masked_First_Name + ' ' + Masked_Last_Name" />
+        <UseFastSinglePass Value="False" />
+        <UseDefaultCommitFrequency Value="True" />
+        <WhereClauseAndSamplingContainer>
+          <WhereClause Value="where ..." />
+          <WhereClauseMode Value="No_WhereClause" />
+          <WantSamplePercent Value="False" />
+          <SamplePercentage Value="100.00" />
+          <WantRowLimit Value="False" />
+          <RowLimit Value="1000" />
+          <WantDistinctSet Value="False" />
+          <ForceInLineNullSkips Value="False" />
+        </WhereClauseAndSamplingContainer>
+        <RangeOptionsContainer>
+          <RangeClause Value="" />
+          <RangeLow Value="" />
+          <RangeHigh Value="" />
+        </RangeOptionsContainer>
+        <DMSPickedParamAndDataSetCollection>
+          <DMSPickedParamAndDataSet>
+            <N2KSQLServerEntity_PickedParam>
+              <N2KSQLServerEntity />
+              <ParamNumber Value="1" />
+              <ParamName Value="DMSPARAM1" />
+            </N2KSQLServerEntity_PickedParam>
+            <DataSetBase />
+          </DMSPickedParamAndDataSet>
+        </DMSPickedParamAndDataSetCollection>
+      </RuleRowInternal>
+      <RuleCrossDBT2T>
+        <DMSRule>
+          <RuleBlock Value="09" />
+          <RuleNumber Value="0016" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="01-0001" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <SourceTableName Value="NAMES" />
+        <TargetTableName Value="dbo.Clients" />
+        <SyncColumnCollection>
+          <N2KSQLServerEntity_PickedColumnAndTextPair>
+            <N2KSQLServerEntity />
+            <OrdinalPosition Value="-1" />
+            <N2KSQLServerEntity_PickedColumn OBJNAME="PickedCol">
+              <N2KSQLServerEntity />
+              <ColumnName Value="Masked_FirstName_LastName" />
+              <ColumnFullDataType Value="nvarchar(300)" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="-1" />
+              <DataType Value="unknown" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <PickedText Value="ClientName" />
+          </N2KSQLServerEntity_PickedColumnAndTextPair>
+        </SyncColumnCollection>
+        <JoinColumnCollection>
+          <N2KSQLServerEntity_PickedColumnAndTextPair>
+            <N2KSQLServerEntity />
+            <OrdinalPosition Value="-1" />
+            <N2KSQLServerEntity_PickedColumn OBJNAME="PickedCol">
+              <N2KSQLServerEntity />
+              <ColumnName Value="ClientNumber" />
+              <ColumnFullDataType Value="int" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="-1" />
+              <DataType Value="unknown" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <PickedText Value="" />
+          </N2KSQLServerEntity_PickedColumnAndTextPair>
+        </JoinColumnCollection>
+        <WhereClauseAndSamplingContainer>
+          <WhereClause Value="" />
+          <WhereClauseMode Value="No_WhereClause" />
+          <WantSamplePercent Value="False" />
+          <SamplePercentage Value="100.00" />
+          <WantRowLimit Value="False" />
+          <RowLimit Value="1000" />
+          <WantDistinctSet Value="False" />
+          <ForceInLineNullSkips Value="False" />
+        </WhereClauseAndSamplingContainer>
+        <CrossDBLoginInfoContainer>
+          <TargetLoginName Value="" />
+          <TargetDatabaseName Value="DataMaskDemo_SourceA" />
+          <TargetServerName Value="localhost" />
+          <EnTargetPassword Value="ThK++OXUUIo=" />
+          <TargetConnectString Value="Data Source=%TARGETSERVERNAME%; Initial Catalog=%TARGETDATABASE%; Integrated Security=SSPI;" />
+          <TargetDatabaseType Value="SQL Server v2016 or higher" />
+          <OracleTCPIPPort Value="" />
+          <OracleServiceName Value="" />
+          <OracleUseTCPIP Value="True" />
+          <OracleUseTnsnames Value="False" />
+          <SQLServerUseSQLServerAuthentication Value="False" />
+          <SQLServerUseWindowsAuthentication Value="True" />
+        </CrossDBLoginInfoContainer>
+      </RuleCrossDBT2T>
+      <RuleCrossDBT2T>
+        <DMSRule>
+          <RuleBlock Value="08" />
+          <RuleNumber Value="0017" />
+          <RuleSubscript Value="-01" />
+          <IsDisabled Value="False" />
+          <IsBulk Value="False" />
+          <WantMultipleActiveResultSets Value="False" />
+          <IsManagedRule Value="False" />
+          <CommitFreq Value="1000" />
+          <SerializedParentRuleID Value="01-0001" />
+          <Description Value="" />
+          <ExpandedState Value="False" />
+          <ForceIsNullsOff Value="False" />
+          <UserSpecifiedRIDIndexEnabled Value="False" />
+          <UserSpecifiedRIDIndex Value="" />
+        </DMSRule>
+        <SourceTableName Value="COMPANY" />
+        <TargetTableName Value="dbo.Clients" />
+        <SyncColumnCollection>
+          <N2KSQLServerEntity_PickedColumnAndTextPair>
+            <N2KSQLServerEntity />
+            <OrdinalPosition Value="-1" />
+            <N2KSQLServerEntity_PickedColumn OBJNAME="PickedCol">
+              <N2KSQLServerEntity />
+              <ColumnName Value="Masked_Company_Name" />
+              <ColumnFullDataType Value="nvarchar(200)" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="-1" />
+              <DataType Value="unknown" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <PickedText Value="ClientName" />
+          </N2KSQLServerEntity_PickedColumnAndTextPair>
+        </SyncColumnCollection>
+        <JoinColumnCollection>
+          <N2KSQLServerEntity_PickedColumnAndTextPair>
+            <N2KSQLServerEntity />
+            <OrdinalPosition Value="-1" />
+            <N2KSQLServerEntity_PickedColumn OBJNAME="PickedCol">
+              <N2KSQLServerEntity />
+              <ColumnName Value="ClientNumber" />
+              <ColumnFullDataType Value="int" />
+              <ColumnConversionWrapper Value="" />
+              <ColumnConversionEnabled Value="False" />
+              <OrdinalPosition Value="-1" />
+              <DataType Value="unknown" />
+              <IsPseudoColumn Value="False" />
+              <DisplayUndefinedTextIfDatatypeNotDefined Value="True" />
+            </N2KSQLServerEntity_PickedColumn>
+            <PickedText Value="" />
+          </N2KSQLServerEntity_PickedColumnAndTextPair>
+        </JoinColumnCollection>
+        <WhereClauseAndSamplingContainer>
+          <WhereClause Value="" />
+          <WhereClauseMode Value="No_WhereClause" />
+          <WantSamplePercent Value="False" />
+          <SamplePercentage Value="100.00" />
+          <WantRowLimit Value="False" />
+          <RowLimit Value="1000" />
+          <WantDistinctSet Value="False" />
+          <ForceInLineNullSkips Value="False" />
+        </WhereClauseAndSamplingContainer>
+        <CrossDBLoginInfoContainer>
+          <TargetLoginName Value="" />
+          <TargetDatabaseName Value="DataMaskDemo_SourceA" />
+          <TargetServerName Value="localhost" />
+          <EnTargetPassword Value="ThK++OXUUIo=" />
+          <TargetConnectString Value="Data Source=%TARGETSERVERNAME%; Initial Catalog=%TARGETDATABASE%; Integrated Security=SSPI;" />
+          <TargetDatabaseType Value="SQL Server v2016 or higher" />
+          <OracleTCPIPPort Value="" />
+          <OracleServiceName Value="" />
+          <OracleUseTCPIP Value="True" />
+          <OracleUseTnsnames Value="False" />
+          <SQLServerUseSQLServerAuthentication Value="False" />
+          <SQLServerUseWindowsAuthentication Value="True" />
+        </CrossDBLoginInfoContainer>
+      </RuleCrossDBT2T>
+    </DMSRuleBindingList>
+  </DMSSetContainer>
+</DMSSetContainer_MaskingSet>
