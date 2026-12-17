@@ -13,7 +13,7 @@ A customer needs masked names to be consistent everywhere, but stored in differe
 | `DataMaskDemo_Staging` | `dbo.NAMES` | `ClientNumber` plus a `Masked_*` column for each name format |
 | | `dbo.COMPANY` | `ClientNumber` plus `Masked_Company_Name` |
 
-`ClientNumber` identifies the same client in every table. Some people and companies appear in both source databases, and some appear in only one.
+`ClientNumber` uniquely identifies one client, which is either a person or a company, never both. The same `ClientNumber` refers to the same client in every table. Some clients appear in both source databases, and some appear in only one.
 
 ## Flow
 
@@ -23,7 +23,7 @@ Run the scripts against SQL Server with a client that supports `GO` batch separa
 
 Run [`CreateDatabases.sql`](CreateDatabases.sql).
 
-This creates all three databases and loads 50 sample clients into the source databases. The staging tables start empty.
+This creates all three databases and loads 100 sample clients (50 people and 50 companies) into the source databases. The staging tables start empty.
 
 > **Warning:** Every run disconnects users from, then drops and recreates, `DataMaskDemo_Staging`, `DataMaskDemo_SourceA` and `DataMaskDemo_SourceB`. Any existing data in them is permanently deleted. The login needs permission to create and drop databases.
 
@@ -31,7 +31,7 @@ This creates all three databases and loads 50 sample clients into the source dat
 
 Run [`ExampleClientsAcrossSources.sql`](ExampleClientsAcrossSources.sql).
 
-This returns two result sets for six example clients: one row per person and one row per company, with a column for how each is represented in each source table. `NULL` means the client isn't in that table. Run it again after masking to compare.
+This returns two result sets for six example clients (three people and three companies): one row per person and one row per company, with a column for how each is represented in each source table. `NULL` means the client isn't in that table. Run it again after masking to compare.
 
 ### 3. Copy the client numbers to staging
 
